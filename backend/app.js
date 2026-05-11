@@ -9,6 +9,11 @@ import materiasRoutes from "./src/routes/materias.js"
 import profesoresRoutes from "./src/routes/profesores.js"
 import registerProfesoresRoutes from "./src/routes/registerProfesores.js"
 import loginProfesoresRoutes from "./src/routes/loginProfesores.js"
+import matriculasRoutes from "./src/routes/matriculas.js"
+import logoutRoutes from "./src/routes/logout.js"
+import recoveryPasswordEstudianteRoutes from "./src/routes/recoveryPasswordEstudiante.js";
+import recoveryPasswordProfesoresRoutes from "./src/routes/recoveryPasswordProfesores.js";
+import sendMailRecoveryRoutes from "./src/utils/sendMailRecovery.js"
 const app = express();
 
 app.use(
@@ -28,5 +33,9 @@ app.use("/api/materias", materiasRoutes);
 app.use("/api/profesores", profesoresRoutes);
 app.use("/api/registerProfesores", registerProfesoresRoutes);
 app.use("/api/loginProfesores", loginProfesoresRoutes);
+app.use("/api/matriculas", matriculasRoutes);
+app.use("/api/logout", logoutRoutes);
+app.use("/api/recoveryPasswordEstudiantes", recoveryPasswordEstudianteRoutes);
+app.use("/api/recoveryPasswordProfesores", recoveryPasswordProfesoresRoutes);
 
-export default app
+export default app;
